@@ -13,3 +13,5 @@ endmodule
 // Fixed identified race condition
 
 // Modified timing constraints 500ns
+
+// Memory layout adjusted for performance
